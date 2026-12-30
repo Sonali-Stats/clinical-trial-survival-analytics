@@ -1,0 +1,3 @@
+ARM,Total_Patients,Mean_Age,Total_Events,Censored_Patients,Event_Rate_Pct,Mean_Followup_Months
+Drug_A,588,61.4,265,323,45.07,17.9
+Placebo,612,61.5,415,197,67.81,14.39

@@ -1,0 +1,11 @@
+ARM,Adverse_Event,Total_Occurrences,Grade_3_Plus_Events
+Drug_A,Fatigue,123,31
+Drug_A,Hepatotoxicity,152,39
+Drug_A,Hypertension,100,14
+Drug_A,Nausea,158,41
+Drug_A,Neutropenia,120,30
+Placebo,Fatigue,80,17
+Placebo,Hepatotoxicity,67,14
+Placebo,Hypertension,116,25
+Placebo,Nausea,74,17
+Placebo,Neutropenia,80,26

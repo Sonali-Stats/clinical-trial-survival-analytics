@@ -1,0 +1,5 @@
+BIOMARKER,ARM,Subjects,Events,Event_Rate_Pct,Avg_Survival_Months
+Negative,Drug_A,331,164,49.55,17.54
+Negative,Placebo,354,240,67.8,14.52
+Positive,Drug_A,257,101,39.3,18.36
+Positive,Placebo,258,175,67.83,14.21
